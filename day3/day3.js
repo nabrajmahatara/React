@@ -40,7 +40,13 @@
 // const subtraction = (a,b) => a-b
 // console.log(subtraction(10,30))
 
-// function arrow implicit return
+// Implicit return (clean and concise)
+const add = (a, b) => a + b;
+
+console.log(add(5, 3)); 
+
+
+// function arrow Explicit return
 const multiply = (a,b) => {
 return a * b;
 }
