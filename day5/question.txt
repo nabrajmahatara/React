@@ -1,0 +1,93 @@
+// # 🏪 Task: Grocery Store Receipt
+
+// Practice using **variables**, **loops**, and **arrays** together.
+// Write your solution in `day2.js`.
+
+// ## Requirements
+
+// 1. Create an **array** of item names:
+//    ```js
+//    const items = ["Milk", "Bread", "Eggs", "Coffee", "Butter"];
+//    ```
+// 2. Create a second **array** of prices (same order):
+//    ```js
+//    const prices = [2.5, 1.8, 3.2, 6.0, 4.4];
+//    ```
+// 3. Use a **variable** `total` starting at `0`.
+// 4. Use a **loop** to:
+//    - Print each item with its price, like `Milk - $2.50`
+//    - Add each price to `total`.
+// 5. After the loop, print the **total**.
+// 6. **Bonus:** Also print how many items cost more than **$3.00**, and print the name of the **most expensive** item.
+
+// ## Expected output (roughly)
+
+// ```
+// Milk - $2.50
+// Bread - $1.80
+// Eggs - $3.20
+// Coffee - $6.00
+// Butter - $4.40
+// -------------------
+// Total: $17.90
+// Items over $3.00: 3
+// Most expensive: Coffee
+// ```
+
+// ## Hints
+
+// - `prices[i].toFixed(2)` formats a number to 2 decimals.
+// - Track the max with a variable that you update inside the loop (compare `prices[i]` against the current biggest).
+// - The two arrays line up by **index** — `items[i]` matches `prices[i]`.
+
+// ---
+
+// # Part 2: Redo it with `map`, `filter`, and `reduce`
+
+// Now solve the same problem **without a manual loop** — use array methods instead.
+
+// Start from a single array of objects:
+
+// ```js
+// const cart = [
+//   { name: "Milk",   price: 2.5 },
+//   { name: "Bread",  price: 1.8 },
+//   { name: "Eggs",   price: 3.2 },
+//   { name: "Coffee", price: 6.0 },
+//   { name: "Butter", price: 4.4 },
+// ];
+// ```
+
+// ## Requirements
+
+// 1. **`map`** — build an array of receipt lines like `"Milk - $2.50"` and print each one.
+// 2. **`reduce`** — compute the `total` of all prices (no loop, no counter variable).
+// 3. **`filter`** — build an array of only the items that cost more than **$3.00**, then print how many there are.
+// 4. **Bonus:** Apply a **10% discount** with `map` (return new objects with the reduced price), then use `reduce` to get the new total.
+
+// ## Expected output (roughly)
+
+// ```
+// Milk - $2.50
+// Bread - $1.80
+// Eggs - $3.20
+// Coffee - $6.00
+// Butter - $4.40
+// -------------------
+// Total: $17.90
+// Items over $3.00: 3
+// Total after 10% off: $16.11
+// ```
+
+// ## Hints
+
+// - `map` returns a **new array** the same length as the original: `cart.map(item => ...)`.
+// - `filter` returns a **new array** with only the items where your test is `true`: `cart.filter(item => item.price > 3)`.
+// - `reduce` collapses an array to **one value**. The accumulator starts at `0`:
+//   ```js
+//   const total = cart.reduce((sum, item) => sum + item.price, 0);
+//   ```
+// - Chain them when it helps: `cart.filter(...).map(...)`.
+
+
+
