@@ -42,7 +42,7 @@ console.log(other);
 const user={
     name:"Nabraj",
     age:20,
-    password:"Secret"     }
+    password:"Secret"}
     
 const {name, ...rest}=user;
 console.log(name);

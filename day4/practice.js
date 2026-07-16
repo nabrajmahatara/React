@@ -11,9 +11,9 @@ salary:"2000"
     }
 }
 
-// const name = fruits.name; // This code is used to extract properties from the object and save them into new, separate variables
-// const age = fruits.age;
-// const{name,age}=fruits; // Destructuring
+const name = fruits.name; // This code is used to extract properties from the object and save them into new, separate variables
+const age = fruits.age;
+const{name,age}=fruits; // Destructuring
 console.log(name)
 console.log(fruits.add());
 console.log(fruits.profession)
