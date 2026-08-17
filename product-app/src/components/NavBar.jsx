@@ -56,6 +56,15 @@ export default function NavBar() {
               About
             </Link>
           </li>
+
+          <li>
+            <Link
+              to="/productform"
+              className="text-[#4E5F70] font-bold text-sm tracking-wide transition-all hover:text-[#2C3A47]"
+            >
+              Add Products
+            </Link>
+          </li>
           <li>
             <Link
               to="/cart"
